@@ -25,9 +25,9 @@
 
 ### I take a platform apart, then build the tool I wanted while I was inside it.
 
-Thirteen of them so far. A Spotify theme in two editions, a Steam client replacement<br/>
-that never opens Steam, two maps for The Blood of Dawnwalker, two Squad server mods,<br/>
-and a shelf of automation tools that all obey the same two rules:<br/>
+Sixteen of them so far. A Spotify theme in two editions, a Steam client replacement<br/>
+that never opens Steam, two maps for The Blood of Dawnwalker, four Squad server projects,<br/>
+a location spoofer and a shelf of automation tools that all obey the same two rules:<br/>
 **never faster than a person**, and **never ask for a password**.
 
 </div>
@@ -50,8 +50,11 @@ and a shelf of automation tools that all obey the same two rules:<br/>
 <tr><td>🎮 <b><a href="https://github.com/Miabeyefendi/SteamEdge">SteamEdge</a></b></td><td>Farms cards, banks playtime, writes achievements. Steam never opens</td></tr>
 <tr><td>🗺️ <b><a href="https://github.com/Miabeyefendi/ValeSangora-InGameMap">ValeSangora-InGameMap</a></b></td><td>1816 markers on Dawnwalker's own map. A UE4SS Lua mod</td></tr>
 <tr><td>🧭 <b><a href="https://github.com/Miabeyefendi/ValeSangora-LiveMap">ValeSangora-LiveMap</a></b></td><td>Live overlay map on Alt+CapsLock. Follows you, marks what you clear</td></tr>
+<tr><td>🛠️ <b><a href="https://github.com/Miabeyefendi/Squad-AdminPanel">Squad-AdminPanel</a></b></td><td>Web admin panel and RCON tool for Squad servers, as a SquadJS plugin</td></tr>
 <tr><td>🔀 <b><a href="https://github.com/Miabeyefendi/Squad-SmartShuffle">Squad-SmartShuffle</a></b></td><td>SquadJS plugin that rebalances teams from each match's stats</td></tr>
 <tr><td>🎙️ <b><a href="https://github.com/Miabeyefendi/Squad-VoteTalkLimit">Squad-VoteTalkLimit</a></b></td><td>Experimental talk-time cap for end-of-match votes. Untested</td></tr>
+<tr><td>📊 <b><a href="https://github.com/Miabeyefendi/Squad-MapPool">Squad-MapPool</a></b></td><td>Vote pool configs for Squad servers, with a simulation of each one</td></tr>
+<tr><td>📍 <b><a href="https://github.com/Miabeyefendi/GeoNoMore">GeoNoMore</a></b></td><td>Fake GPS location in Chrome and Firefox, time zone kept in step</td></tr>
 <tr><td>🎬 <b><a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow">Letterboxd-Munfollow</a></b></td><td>Finds who never followed back. Unfollow, block or unblock in bulk</td></tr>
 <tr><td>🎬 <b><a href="https://github.com/Miabeyefendi/Letterboxd-Masfollow">Letterboxd-Masfollow</a></b></td><td>The other direction. Targets real accounts, skips the dead ones</td></tr>
 <tr><td>📨 <b><a href="https://github.com/Miabeyefendi/IG-DMKeep">IG-DMKeep</a></b></td><td>Saves your Instagram conversations, media included, in the browser</td></tr>
@@ -62,7 +65,7 @@ and a shelf of automation tools that all obey the same two rules:<br/>
 </div>
 
 <div align="center">
-<sub>Every one of them is documented in <b>English · Türkçe · Español · 简体中文 · Русский</b>, except the live map, which is English only</sub>
+<sub>Every one of them is documented in <b>English · Türkçe · Español · 简体中文 · Русский</b>, except the live map and the map pool, which are English only</sub>
 </div>
 
 ---
