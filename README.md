@@ -17,6 +17,8 @@
 ![Playwright](https://img.shields.io/badge/Playwright-1E293B?style=for-the-badge&logo=playwright&logoColor=0EA5E9)
 ![CSS](https://img.shields.io/badge/CSS-1E293B?style=for-the-badge&logo=css&logoColor=22C55E)
 
+**English** · [Türkçe](./docs/locales/README_TR.md) · [Español](./docs/locales/README_ES.md) · [简体中文](./docs/locales/README_ZH.md) · [Русский](./docs/locales/README_RU.md)
+
 </div>
 
 ---
@@ -65,7 +67,7 @@ a location spoofer and a shelf of automation tools that all obey the same two ru
 </div>
 
 <div align="center">
-<sub>Every one of them is documented in <b>English · Türkçe · Español · 简体中文 · Русский</b>, except the live map and the map pool, which are English only</sub>
+<sub>Every one of them is documented in <b>English · Türkçe · Español · 简体中文 · Русский</b></sub>
 </div>
 
 ---
